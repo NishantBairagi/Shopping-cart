@@ -1,1 +1,1 @@
-# Shopping-cart
+# Shopping-cart app for practice
